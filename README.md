@@ -57,7 +57,7 @@ $question = app('mathcaptcha')->generate();
 
 ---
 
-### 2. Blade Form Example
+### 2. Blade Form Example (With Error handling)
 
 ```blade
 <form method="POST" action="{{ route('contact.submit') }}">
@@ -68,6 +68,9 @@ $question = app('mathcaptcha')->generate();
 
     <button type="submit">Submit</button>
 </form>
+ @error('captcha_answer')
+        <div style="color:red">{{ $message }}</div>
+@enderror
 ```
 
 ---
