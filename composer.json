@@ -1,0 +1,38 @@
+{
+    "name": "vivekco/laravel-math-captcha",
+    "description": "Simple single-digit arithmetic captcha for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "VCO",
+            "email": "ojhavivekchandra7@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Vivekco\\MathCaptcha\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../laravel-math-captcha"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^10.0|^11.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Vivekco\\MathCaptcha\\MathCaptchaServiceProvider"
+            ]
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "nunomaduro/collision": "^7.0"
+    }
+}
